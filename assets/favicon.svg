@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Tabish Almas</title>
+  <rect width="64" height="64" rx="14" fill="#13151c"/>
+  <path d="M13 12h8v10h6v7h-6v13c0 3 1 4 4 4h2v7h-4c-7 0-10-4-10-11V29H8v-7h5Z" fill="#f4ede3"/>
+  <path d="M39 21c-8 0-13 6-13 16s5 16 13 16c3 0 6-1 8-4v3h7V22h-7v3c-2-3-5-4-8-4Zm1 7c5 0 7 4 7 9s-2 9-7 9-7-4-7-9 2-9 7-9Z" fill="#9dbbea" fill-rule="evenodd"/>
+  <circle cx="59" cy="50" r="3" fill="#f2b38b"/>
+</svg>
